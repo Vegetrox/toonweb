@@ -1,0 +1,68 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background-color:#ffffff;
+background-image: radial-gradient(#d9d9d9 1px, transparent 1px);
+background-size:20px 20px;
+}
+
+header{
+padding:20px;
+text-align:center;
+background:white;
+border-bottom:1px solid #ddd;
+}
+
+main{
+max-width:800px;
+margin:auto;
+padding:20px;
+}
+
+.episode-list{
+margin-bottom:30px;
+}
+
+.episode-list ul{
+list-style:none;
+padding:0;
+}
+
+.episode-list li{
+padding:8px;
+cursor:pointer;
+background:white;
+margin-bottom:5px;
+border:1px solid #ddd;
+}
+
+.reader{
+background:white;
+padding:20px;
+border:1px solid #ddd;
+}
+
+#webtoon-container img{
+width:100%;
+margin-bottom:10px;
+border-radius:4px;
+}
+
+.navigation{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+button{
+padding:10px 20px;
+cursor:pointer;
+border:none;
+background:#222;
+color:white;
+border-radius:4px;
+}
+
+button:hover{
+background:#444;
+}
